@@ -65,8 +65,12 @@ h3 { font-size: 1.05rem; margin-bottom: .35rem; }
 .card p { margin-bottom: .75rem; font-size: .95rem; }
 .card a { font-size: .9rem; }
 
-.skills { display: grid; grid-template-columns: 7rem 1fr; gap: .5rem 1rem; }
-.skills dt { color: var(--muted); }
+.skills { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; }
+@media (max-width: 480px) { .skills { grid-template-columns: 1fr; gap: .4rem; } .skills dd { margin-bottom: .6rem; } }
+.skills dt { color: var(--muted); padding-top: .2rem; }
+.badges { list-style: none; display: flex; flex-wrap: wrap; gap: .4rem; }
+.badge { display: inline-flex; align-items: center; gap: .4rem; padding: .3rem .6rem; background: var(--c); color: #fff; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; line-height: 1.2; border-radius: 3px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.1); }
+.badge img { width: 14px; height: 14px; }
 
 .links { list-style: none; display: flex; flex-wrap: wrap; gap: 1.5rem; }
 
